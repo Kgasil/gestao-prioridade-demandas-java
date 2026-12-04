@@ -1,3 +1,7 @@
+<!-- kg-portfolio-cover-v2 -->
+<p align="center"><a href="https://kgasil.github.io/portfolio/cases.html#priority"><img src="assets/portfolio-cover-v2.svg" width="900" alt="Priorização operacional — Operational prioritization"></a></p>
+<p align="center"><a href="https://kgasil.github.io/portfolio/cases.html#priority">Estudo de caso / Case study</a> · <a href="https://kgasil.github.io/portfolio/lab.html#priority">Demo ilustrativa / Illustrative demo</a> · <a href="https://github.com/Kgasil">Perfil / Profile</a></p>
+
 # Gestão e Priorização de Demandas em Java (POO)
 
 <!-- kg-personal-portfolio-v1 -->
